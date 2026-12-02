@@ -1,0 +1,58 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.5)
+
+2026-12-02T07:28:09.584+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.LexPayApiApplication      : Starting LexPayApiApplication v1.0.0 using Java 21.0.6 with PID 23932 (C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api\target\lexpay-case-management-api-1.0.0.jar started by waane.mbale in C:\Users\waane.mbale\OneDrive - LSA Group\Apps\MLife\personal-projects\lexpay-simple-case-management\springboot-api)
+2026-12-02T07:28:09.591+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.LexPayApiApplication      : No active profile set, falling back to 1 default profile: "h2"
+2026-12-02T07:28:14.430+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T07:28:14.846+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 373 ms. Found 12 JPA repository interfaces.
+2026-12-02T07:28:17.781+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-02T07:28:17.857+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T07:28:17.859+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-12-02T07:28:18.065+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-02T07:28:18.069+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 8336 ms
+2026-12-02T07:28:18.845+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-02T07:28:19.170+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.13.Final
+2026-12-02T07:28:19.360+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-02T07:28:20.668+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T07:28:20.847+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-02T07:28:21.839+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:lexpay user=SA
+2026-12-02T07:28:21.847+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-02T07:28:22.106+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T07:28:26.662+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T07:28:27.081+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T07:28:28.532+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T07:28:36.357+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name appUserDetailsService
+2026-12-02T07:28:38.965+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:lexpay'
+2026-12-02T07:28:39.519+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T07:28:39.602+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.LexPayApiApplication      : Started LexPayApiApplication in 31.073 seconds (process running for 32.326)
+2026-12-02T07:28:40.335+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Institution of proceedings' with 7 sub-tasks
+2026-12-02T07:28:40.425+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Instructions' with 14 sub-tasks
+2026-12-02T07:28:40.502+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Interlocutory proceedings in Chambers' with 13 sub-tasks
+2026-12-02T07:28:40.560+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Attendance' with 11 sub-tasks
+2026-12-02T07:28:40.575+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Perusals' with 2 sub-tasks
+2026-12-02T07:28:40.589+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Drawing Documents' with 3 sub-tasks
+2026-12-02T07:28:40.608+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Opinions' with 2 sub-tasks
+2026-12-02T07:28:40.626+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Communications, Printing, photocopying, Messengers etc' with 4 sub-tasks
+2026-12-02T07:28:40.637+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Subpoenas or Summons to Witness' with 1 sub-tasks
+2026-12-02T07:28:40.649+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Travelling and out of Station Allowances' with 3 sub-tasks
+2026-12-02T07:28:40.669+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded task scale 'Appeals to the High Court' with 6 sub-tasks
+2026-12-02T07:28:40.841+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded user admin@lexpay.com (superAdmin=true)
+2026-12-02T07:28:40.939+02:00  INFO 23932 --- [lexpay-case-management-api] [           main] com.lexpay.api.bootstrap.DataSeeder      : Seeded user wayne@lexpay.com (superAdmin=false)
+2026-12-02T07:29:10.702+02:00  INFO 23932 --- [lexpay-case-management-api] [nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T07:29:10.703+02:00  INFO 23932 --- [lexpay-case-management-api] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T07:29:10.707+02:00  INFO 23932 --- [lexpay-case-management-api] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-02T07:29:15.163+02:00  INFO 23932 --- [lexpay-case-management-api] [nio-8080-exec-3] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 4245 ms
