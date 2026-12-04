@@ -1,6 +1,6 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.Task;
+import com.lexpay.api.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;

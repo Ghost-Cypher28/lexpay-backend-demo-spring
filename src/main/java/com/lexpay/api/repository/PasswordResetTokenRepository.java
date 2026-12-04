@@ -1,6 +1,6 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.PasswordResetToken;
+import com.lexpay.api.entity.PasswordResetToken;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

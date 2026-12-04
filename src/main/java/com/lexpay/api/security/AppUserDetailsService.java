@@ -1,6 +1,6 @@
 package com.lexpay.api.security;
 
-import com.lexpay.api.domain.User;
+import com.lexpay.api.entity.User;
 import com.lexpay.api.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

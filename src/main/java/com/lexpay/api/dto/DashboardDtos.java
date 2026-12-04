@@ -1,6 +1,6 @@
 package com.lexpay.api.dto;
 
-import com.lexpay.api.domain.enums.BillStatus;
+import com.lexpay.api.entity.enums.BillStatus;
 
 import java.util.List;
 import java.util.Map;

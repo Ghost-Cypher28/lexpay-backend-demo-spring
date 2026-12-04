@@ -1,8 +1,8 @@
 package com.lexpay.api.service;
 
-import com.lexpay.api.domain.Bill;
-import com.lexpay.api.domain.enums.BillStatus;
-import com.lexpay.api.domain.enums.EntityStatus;
+import com.lexpay.api.entity.Bill;
+import com.lexpay.api.entity.enums.BillStatus;
+import com.lexpay.api.entity.enums.EntityStatus;
 import com.lexpay.api.dto.DashboardDtos.ChartResponse;
 import com.lexpay.api.dto.DashboardDtos.DashboardResponse;
 import com.lexpay.api.dto.DashboardDtos.MonthlyPoint;

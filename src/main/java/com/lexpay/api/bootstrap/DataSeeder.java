@@ -1,20 +1,18 @@
 package com.lexpay.api.bootstrap;
 
-import com.lexpay.api.domain.ClientType;
-import com.lexpay.api.domain.LawFirm;
-import com.lexpay.api.domain.SubTask;
-import com.lexpay.api.domain.TaskScale;
-import com.lexpay.api.domain.User;
-import com.lexpay.api.domain.enums.EntityStatus;
-import com.lexpay.api.domain.enums.UserRole;
-import com.lexpay.api.domain.enums.UserStatus;
+import com.lexpay.api.entity.ClientType;
+import com.lexpay.api.entity.LawFirm;
+import com.lexpay.api.entity.SubTask;
+import com.lexpay.api.entity.TaskScale;
+import com.lexpay.api.entity.User;
+import com.lexpay.api.entity.enums.EntityStatus;
+import com.lexpay.api.entity.enums.UserRole;
+import com.lexpay.api.entity.enums.UserStatus;
 import com.lexpay.api.repository.ClientTypeRepository;
 import com.lexpay.api.repository.LawFirmRepository;
 import com.lexpay.api.repository.SubTaskRepository;
 import com.lexpay.api.repository.TaskScaleRepository;
 import com.lexpay.api.repository.UserRepository;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -23,12 +21,13 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
 import java.util.List;
+import java.util.logging.Logger;
 
 @Component
 @ConditionalOnProperty(name = "app.seed.enabled", havingValue = "true", matchIfMissing = true)
 public class DataSeeder implements CommandLineRunner {
 
-    private static final Logger log = LoggerFactory.getLogger(DataSeeder.class);
+    private static final Logger log = Logger.getLogger(DataSeeder.class.getName());
 
     private final TaskScaleRepository taskScaleRepository;
     private final SubTaskRepository subTaskRepository;
@@ -180,7 +179,7 @@ public class DataSeeder implements CommandLineRunner {
             subTask.setSortOrder(subTaskOrder++);
             subTaskRepository.save(subTask);
         }
-        log.info("Seeded task scale '{}' with {} sub-tasks", name, subTasks.length);
+        log.info("Seeded task scale '" + name + "' with " + subTasks.length + " sub-tasks");
     }
 
     private void seedClientTypes() {
@@ -242,6 +241,6 @@ public class DataSeeder implements CommandLineRunner {
         user.setCity("Lusaka");
         user.setZip("10101");
         userRepository.save(user);
-        log.info("Seeded user {} (superAdmin={})", email, superAdmin);
+        log.info("Seeded user " + email + " (superAdmin=" + superAdmin + ")");
     }
 }

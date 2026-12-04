@@ -1,6 +1,6 @@
 package com.lexpay.api.dto;
 
-import com.lexpay.api.domain.enums.BillStatus;
+import com.lexpay.api.entity.enums.BillStatus;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;

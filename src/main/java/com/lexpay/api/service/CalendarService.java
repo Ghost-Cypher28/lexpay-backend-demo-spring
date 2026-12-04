@@ -2,9 +2,9 @@ package com.lexpay.api.service;
 
 import com.lexpay.api.common.exception.BadRequestException;
 import com.lexpay.api.common.exception.NotFoundException;
-import com.lexpay.api.domain.Bill;
-import com.lexpay.api.domain.CalendarEvent;
-import com.lexpay.api.domain.LawFirm;
+import com.lexpay.api.entity.Bill;
+import com.lexpay.api.entity.CalendarEvent;
+import com.lexpay.api.entity.LawFirm;
 import com.lexpay.api.dto.CalendarDtos.EventRequest;
 import com.lexpay.api.dto.CalendarDtos.EventResponse;
 import com.lexpay.api.dto.Summaries.BillOption;

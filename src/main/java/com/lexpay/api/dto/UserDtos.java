@@ -1,7 +1,7 @@
 package com.lexpay.api.dto;
 
-import com.lexpay.api.domain.enums.UserRole;
-import com.lexpay.api.domain.enums.UserStatus;
+import com.lexpay.api.entity.enums.UserRole;
+import com.lexpay.api.entity.enums.UserStatus;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;

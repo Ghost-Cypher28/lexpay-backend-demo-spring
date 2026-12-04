@@ -1,6 +1,6 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.ClientType;
+import com.lexpay.api.entity.ClientType;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

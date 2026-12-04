@@ -1,7 +1,7 @@
 package com.lexpay.api.service;
 
 import com.lexpay.api.common.exception.NotFoundException;
-import com.lexpay.api.domain.User;
+import com.lexpay.api.entity.User;
 import com.lexpay.api.dto.UserDtos.UpdateProfileRequest;
 import com.lexpay.api.dto.UserDtos.UserResponse;
 import com.lexpay.api.repository.UserRepository;

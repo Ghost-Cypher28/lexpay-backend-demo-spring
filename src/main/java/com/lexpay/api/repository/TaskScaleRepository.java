@@ -1,6 +1,6 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.TaskScale;
+import com.lexpay.api.entity.TaskScale;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

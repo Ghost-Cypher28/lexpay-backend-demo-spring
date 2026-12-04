@@ -1,7 +1,7 @@
 package com.lexpay.api.security;
 
-import com.lexpay.api.domain.User;
-import com.lexpay.api.domain.enums.UserRole;
+import com.lexpay.api.entity.User;
+import com.lexpay.api.entity.enums.UserRole;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;

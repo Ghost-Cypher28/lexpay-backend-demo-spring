@@ -1,7 +1,7 @@
 package com.lexpay.api.service;
 
 import com.lexpay.api.common.exception.NotFoundException;
-import com.lexpay.api.domain.TaskScale;
+import com.lexpay.api.entity.TaskScale;
 import com.lexpay.api.dto.TaskScaleDtos.TaskScaleResponse;
 import com.lexpay.api.repository.SubTaskRepository;
 import com.lexpay.api.repository.TaskScaleRepository;

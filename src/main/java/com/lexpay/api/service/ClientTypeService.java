@@ -2,7 +2,7 @@ package com.lexpay.api.service;
 
 import com.lexpay.api.common.exception.ConflictException;
 import com.lexpay.api.common.exception.NotFoundException;
-import com.lexpay.api.domain.ClientType;
+import com.lexpay.api.entity.ClientType;
 import com.lexpay.api.dto.ClientTypeDtos.ClientTypeRequest;
 import com.lexpay.api.dto.ClientTypeDtos.ClientTypeResponse;
 import com.lexpay.api.repository.ClientRepository;

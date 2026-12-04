@@ -1,6 +1,6 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.Bill;
+import com.lexpay.api.entity.Bill;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
@@ -38,7 +38,7 @@ public interface BillRepository extends JpaRepository<Bill, Long>, JpaSpecificat
             "group by b.client.id, b.client.clientName order by count(b) desc")
     List<Object[]> findTopClients(@Param("firmId") Long firmId, Pageable pageable);
 
-    @Query("select b from Bill b where b.status <> com.lexpay.api.domain.enums.BillStatus.PAID " +
+    @Query("select b from Bill b where b.status <> com.lexpay.api.entity.enums.BillStatus.PAID " +
             "and (:firmId is null or b.lawFirm.id = :firmId) order by b.createdAt desc")
     List<Bill> findUnpaid(@Param("firmId") Long firmId);
 

@@ -1,7 +1,7 @@
 package com.lexpay.api.repository;
 
-import com.lexpay.api.domain.Lawyer;
-import com.lexpay.api.domain.enums.EntityStatus;
+import com.lexpay.api.entity.Lawyer;
+import com.lexpay.api.entity.enums.EntityStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Modifying;
